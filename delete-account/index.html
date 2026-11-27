@@ -2,12 +2,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete Your Data – Tadbir Labs</title>
-<meta name="description" content="How to delete your Tadbir data: records on your device, backup and export files, device backups, and the purchase record kept by RevenueCat. Tadbir has no accounts.">
+<meta name="description" content="How to delete your Tadbir data: records on your device, backup and export files, the Google Drive backup, device backups, and the purchase record kept by RevenueCat. Tadbir has no accounts.">
 <meta name="theme-color" content="#001847">
 <link rel="icon" href="/assets/img/tadbir-icon.png">
 <link rel="stylesheet" href="/assets/css/pages.css">
 <meta property="og:title" content="Delete Your Data – Tadbir Labs">
-<meta property="og:description" content="How to delete your Tadbir data: records on your device, backup and export files, device backups, and the purchase record kept by RevenueCat. Tadbir has no accounts.">
+<meta property="og:description" content="How to delete your Tadbir data: records on your device, backup and export files, the Google Drive backup, device backups, and the purchase record kept by RevenueCat. Tadbir has no accounts.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tadbirlabs.net/delete-account/">
 <link rel="canonical" href="https://tadbirlabs.net/delete-account/">
@@ -31,14 +31,14 @@
     </div>
     <div class="page-head">
       <h1>Delete Your Data</h1>
-      <p class="meta"><strong>Last updated:</strong> Nov 24, 2026</p>
+      <p class="meta"><strong>Last updated:</strong> Nov 27, 2026</p>
     </div>
   </div>
 </header>
 
 <main id="main"><div class="article">
 <div class="important-notice">
-  <p><strong>Tadbir has no accounts.</strong> You never sign up, so there is no Tadbir account to delete. Your records are stored on your device. Apple, Google and RevenueCat process the information needed for purchases, and your device's own backups may include Tadbir's data. This page shows how to delete each of them. See the <a href="/privacy/">Privacy Policy</a> for details.</p>
+  <p><strong>Tadbir has no accounts.</strong> You never sign up, so there is no Tadbir account to delete. Your records are stored on your device. Apple, Google and RevenueCat process the information needed for purchases, and your device's own backups may include Tadbir's data. If you turned on the Google Drive backup, your encrypted backups are in your own Google Drive. This page shows how to delete each of them. See the <a href="/privacy/">Privacy Policy</a> for details.</p>
 </div>
 
 <!-- Quick Overview -->
@@ -54,6 +54,10 @@
       <p>Delete the files you saved, and your device's own backups if needed.</p>
     </div>
     <div class="summary-item">
+      <h3>Google Drive Backup</h3>
+      <p>Choose "Delete cloud data" in the app, or delete Tadbir's hidden data in Google Drive.</p>
+    </div>
+    <div class="summary-item">
       <h3>Purchase Record</h3>
       <p>Email us your order number to delete the record kept by RevenueCat.</p>
     </div>
@@ -66,7 +70,7 @@
 
 <h2>Before You Delete: Keep a Copy</h2>
 <p>Deleting cannot be undone. To keep a copy of your records, open Tadbir and go to <strong>More → Settings → Data → Export your data</strong>. You can create a full backup, a CSV file or a PDF report.</p>
-<p class="warning-notice"><strong>Keep the file private:</strong> backup and export files contain your financial data and are not encrypted.</p>
+<p class="warning-notice"><strong>Keep the file private:</strong> local backup and export files contain your financial data and are not encrypted.</p>
 
 <h2>1. Delete Data on Your Device</h2>
 
@@ -90,7 +94,16 @@
 <h2>2. Delete Backup and Export Files</h2>
 <p>Files you exported from Tadbir (full backups, CSV, PDF or database files) stay wherever you saved or sent them, such as the Files app, a cloud drive, email or a chat. Delete them there.</p>
 
-<h2>3. Your Device's Own Backups</h2>
+<h2>3. Delete Your Google Drive Backup</h2>
+<p>If you connected Google Drive in Tadbir (version 8.0.0 or later), your encrypted backups are in a hidden folder of your own Google Drive. We cannot see or delete them; you can:</p>
+<ul>
+  <li><strong>In the app:</strong> open <strong>More → Settings → Data → Google Drive → Delete cloud data</strong> and confirm. This deletes every backup and receipt file Tadbir stored in your Drive and disconnects the account. A small marker stays there so that your other phones stop using the deleted backups; it contains none of your records.</li>
+  <li><strong>"Disconnect"</strong> on the same page only stops backups on that phone. The backups stay in your Drive.</li>
+  <li><strong>Without the app:</strong> on a computer, open Google Drive, then <strong>Settings → Manage apps</strong>. Next to Tadbir, choose <strong>Options → Delete hidden app data</strong>. You can also remove Tadbir's access to your account in your Google Account, under <strong>Security → Third-party apps and services</strong>. The wording can change on Google's side.</li>
+</ul>
+<p>Uninstalling Tadbir does not delete these backups.</p>
+
+<h2>4. Your Device's Own Backups</h2>
 <p>Your device may include Tadbir's data in its own backups:</p>
 <ul>
   <li><strong>iPhone and iPad:</strong> iCloud Backup can include Tadbir's data. To remove it from your iCloud backup, open <strong>Settings → [your name] → iCloud → Manage Account Storage → Backups</strong>, choose this device, and turn off Tadbir. The wording varies between iOS versions.</li>
@@ -98,7 +111,7 @@
 </ul>
 <p>These backups are run by Apple and Google. We cannot see or delete them.</p>
 
-<h2>4. Delete Your Purchase Record</h2>
+<h2>5. Delete Your Purchase Record</h2>
 <p>If you bought Premium, RevenueCat keeps a record of the purchase with a random ID. It never contains your financial records. To ask us to delete it:</p>
 <ol>
   <li>Find your order number:
@@ -112,14 +125,14 @@
 </ol>
 <p>Apple and Google keep their own purchase records under their privacy policies and legal duties, such as tax law. We cannot delete those. If you keep using Tadbir afterwards, RevenueCat starts a new record with a new random ID, and your purchases are added to it again when you restore them or your subscription renews.</p>
 
-<h2>5. Cancel a Subscription</h2>
+<h2>6. Cancel a Subscription</h2>
 <p>Deleting data or uninstalling Tadbir does not cancel a subscription. To cancel:</p>
 <ul>
   <li><strong>iPhone or iPad:</strong> open <strong>Settings → [your name] → Subscriptions → Tadbir → Cancel Subscription</strong>.</li>
   <li><strong>Android:</strong> open <strong>Google Play → your profile → Payments & subscriptions → Subscriptions → Tadbir → Cancel subscription</strong>.</li>
 </ul>
 
-<h2>6. Messages You Sent Us</h2>
+<h2>7. Messages You Sent Us</h2>
 <p>If you emailed us or messaged us on Telegram, ask us at <a href="mailto:support@tadbirlabs.net">support@tadbirlabs.net</a> and we will delete your messages, unless the law requires us to keep them.</p>
 
 <h2>Questions</h2>
