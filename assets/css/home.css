@@ -490,3 +490,17 @@ section { padding-block: 84px; }
   .pledges { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-3); }
   .pledge { padding: var(--spacing-4) var(--spacing-5); }
 }
+
+/* The studio's other app */
+.other { padding-block: 56px 0; }
+.other-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--spacing-6); padding: var(--spacing-6) var(--spacing-8); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-page); }
+.other-card img { width: 72px; height: 72px; }
+.other-card h2 { margin-block-start: 4px; font-size: clamp(1.45rem, 2.5vw, 1.95rem); }
+:lang(ar) .other-card .eyebrow { text-transform: none; }
+.other-card h2 + p { margin-block-start: var(--spacing-2); color: var(--muted); }
+@media (max-width: 760px) {
+  .other { padding-block: 36px 0; }
+  .other-card { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--spacing-4); padding: var(--spacing-5); border-radius: 22px; }
+  .other-card img { width: 52px; height: 52px; }
+  .other-card .btn { grid-column: 1 / -1; text-align: center; }
+}
