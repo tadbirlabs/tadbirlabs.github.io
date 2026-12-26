@@ -491,16 +491,19 @@ section { padding-block: 84px; }
   .pledge { padding: var(--spacing-4) var(--spacing-5); }
 }
 
-/* The studio's other app */
-.other { padding-block: 56px 0; }
-.other-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--spacing-6); padding: var(--spacing-6) var(--spacing-8); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-page); }
-.other-card img { width: 72px; height: 72px; }
-.other-card h2 { margin-block-start: 4px; font-size: clamp(1.45rem, 2.5vw, 1.95rem); }
-:lang(ar) .other-card .eyebrow { text-transform: none; }
-.other-card h2 + p { margin-block-start: var(--spacing-2); color: var(--muted); }
+/* The studio's other app, after Tadbir's own download section */
+.other { padding-block: 0 72px; }
+.other-card { display: grid; grid-template: "icon name action" auto "icon text action" auto / auto minmax(0, 1fr) auto; align-items: center; column-gap: var(--spacing-6); row-gap: var(--spacing-2); padding: var(--spacing-6) var(--spacing-8); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-page); }
+.other-card img { grid-area: icon; width: 72px; height: 72px; }
+.other-name { grid-area: name; }
+.other-name h2 { margin-block-start: 2px; font-size: clamp(1.45rem, 2.5vw, 1.95rem); }
+:lang(ar) .other-name .eyebrow { text-transform: none; }
+.other-text { grid-area: text; color: var(--muted); text-wrap: pretty; }
+.btn-line { background: transparent; color: var(--action); border: 1.5px solid currentColor; }
+.other-card .btn { grid-area: action; text-align: center; }
+@media (max-width: 860px) { .other { padding-block-end: 48px; } }
 @media (max-width: 760px) {
-  .other { padding-block: 36px 0; }
-  .other-card { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--spacing-4); padding: var(--spacing-5); border-radius: 22px; }
-  .other-card img { width: 52px; height: 52px; }
-  .other-card .btn { grid-column: 1 / -1; text-align: center; }
+  .other { padding-block-end: var(--spacing-8); }
+  .other-card { grid-template: "icon name" auto "text text" auto "action action" auto / auto minmax(0, 1fr); gap: var(--spacing-4); padding: var(--spacing-5); border-radius: 22px; }
+  .other-card img { width: 56px; height: 56px; }
 }
